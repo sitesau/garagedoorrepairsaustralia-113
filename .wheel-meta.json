@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1167,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-113",
+  "project": "garage-door-repair-services-budget-tips-d35504f4c779ecaf9c0a683",
+  "parent_t1_ref": "garagedoorrepairsaustralia-156",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repair services budget tips",
+  "intended_url": "https://sites-e470-2.web.app/garage-door-repair-services-budget-tips-d35504f4c779ecaf9c0a683/",
+  "tier": "T2",
+  "writeback_nonce": "35710910e64268d9",
+  "links": [
+    {
+      "target_url": "http://garage-door-repair-services-faq-750d34a32daf712dbc03216dcaf6ee9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this garage door repair services faq resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
